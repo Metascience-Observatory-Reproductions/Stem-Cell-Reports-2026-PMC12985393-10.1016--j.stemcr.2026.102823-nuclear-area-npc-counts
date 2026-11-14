@@ -1,0 +1,4 @@
+note: paired (x, y) matching for raster scatters runs with --gpu (or add it on the CPU with --matchers ordered,sorted,trend,paired)
+1 files -> /tmp/rs42/screen with 1 workers
+  HIT tier 1: /home/dan/Dropbox/AAA_METASCIENCE_OBSERVATORY/forensic_metascience_papers/rng_europepmc_screen/10.1016--j.stemcr.2026.102823/supplementary/mmc2.xlsx
+[  600.0s] 1/1 tier 1=1

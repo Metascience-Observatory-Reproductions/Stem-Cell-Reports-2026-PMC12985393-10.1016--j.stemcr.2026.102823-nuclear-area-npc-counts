@@ -1,0 +1,44 @@
+row,A,B,C,D,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X,Y,Z,AA
+1,,,,,,,,,,,,,,,,,,,,,,,,,,,
+2,,Figure 3B: NPC puncta number,,,,,,,,,Figure 3 3C: NPC density,,,,,,,,,,,,,,,,
+3,,,,,,,,,,,,,,,,,,,,,,,,,,,
+4,,Variable,Condition,n value,Mean,SEM,Test type,Test statistic,p-value,,Variable,Condition,n value,Mean,SEM,Test type,Test statistic,p-value,,,,,,,,,
+5,,"Number of 
+NPC puncta",Day -2,n=50,1199,37.94,"One-way ANOVA
+AMp","F (7, 392) = 424.1",p<0.0001,,NPC density,Day -2,n=50,5.945,0.2252,"One-way ANOVA
+AMp","F (7, 392) = 56.09",p<0.0001,,,,,,,,,
+6,,,AMp Day 0,,873.1,18.26,,,,,,AMp Day 0,,4.878,0.2119,,,,,,,,,,,,
+7,,,AMp Day 3 MAP2-,,717.1,13.46,"Student's 
+t-test","t=24.07, df=98",p<0.0001,,,AMp Day 3 MAP2-,,4.071,0.1909,"Student's 
+t-test","t=1.647, df=98",p=0.1207,,,,,,,,,
+8,,,AMp Day 3 MAP2+,,300.1,10.89,,,,,,AMp Day 3 MAP2+,,3.63,0.1876,,,,,,,,,,,,
+9,,,AMp Day 7 MAP2-,,615.3,18.67,"Student's 
+t-test","t=22.96, df=98",p<0.0001,,,AMp Day 7 MAP2-,,3.885,0.1316,"Student's 
+t-test","t=9.665, df=98",p<0.0001,,,,,,,,,
+10,,,AMp Day 7 MAP2+,,175.2,4.355,,,,,,AMp Day 7 MAP2+,,2.24,0.108,,,,,,,,,,,,
+11,,,AMp Day 14 MAP2-,,450.2,14.54,"Student's 
+t-test","t=24.74, df=98",p<0.0001,,,AMp Day 14 MAP2-,,3.838,0.232,"Student's 
+t-test","t=8.623, df=98",p<0.0001,,,,,,,,,
+12,,,AMp Day 14 MAP2+,,86.02,2.326,,,,,,AMp Day 14 MAP2+,,1.75,0.06915,,,,,,,,,,,,
+13,,,Day -2,,1199,37.94,"One-way ANOVA
+AMpu","F (7, 392) = 481.2",p<0.0001,,,Day -2,,5.945,0.2252,"One-way ANOVA
+AMpu","F (7, 392) = 20.06",p<0.0001,,,,,,,,,
+14,,,AMpu Day 0,,813,23.57,,,,,,AMpu Day 0,,5.033,0.3954,,,,,,,,,,,,
+15,,,AMpu Day 3 MAP2-,,502.3,17.64,"Student's 
+t-test","t=16.62, df=98",p<0.0001,,,AMpu Day 3 MAP2-,,4.239,0.7981,"Student's 
+t-test","t=2.072, df=98",p=0.0408,,,,,,,,,
+16,,,AMpu Day 3 MAP2+,,190,6.446,,,,,,AMpu Day 3 MAP2+,,2.57,0.1101,,,,,,,,,,,,
+17,,,AMpu Day 7 MAP2-,,380.5,10.85,"Student's 
+t-test","t=22.47, df=98",p<0.0001,,,AMpu Day 7 MAP2-,,3.556,0.2424,"Student's 
+t-test","t=6.707, df=98",p<0.0001,,,,,,,,,
+18,,,AMpu Day 7 MAP2+,,120.1,4.057,,,,,,AMpu Day 7 MAP2+,,1.903,0.04464,,,,,,,,,,,,
+19,,,AMpu Day 14 MAP2-,,230.9,9.237,"Student's 
+t-test","t=19.22, df=98",p<0.0001,,,AMpu Day 14 MAP2-,,3.284,0.2207,"Student's 
+t-test","t=8.532, df=98",p<0.0001,,,,,,,,,
+20,,,AMpu Day 14 MAP2+,,51.88,1.205,,,,,,AMpu Day 14 MAP2+,,1.338,0.0576,,,,,,,,,,,,
+21,,,AMp vs AMpu d3 MAP2+,,NA,NA,Student's t-test,"t=8.695, df=98",p<0.0001,,,AMp vs AMpu d3 MAP2+,,NA,NA,Student's t-test,"t=4.874, df=98",p<0.0001,,,,,,,,,
+22,,,AMp vs AMpu d7 MAP2+,,,,,"t=9.251, df=98",p<0.0001,,,AMp vs AMpu d7 MAP2+,,,,,"t=2.879, df=98",p=0.0049,,,,,,,,,
+23,,,AMp vs AMpu d14 MAP2+,,,,,"t=13.03, df=98",p<0.0001,,,AMp vs AMpu d14 MAP2+,,,,,"t=4.576, df=98",p<0.0001,,,,,,,,,
+24,,,AMp vs AMpu d3 MAP2-,,,,,"t=9.676, df=98",p<0.0001,,,AMp vs AMpu d3 MAP2-,,,,,"t=0.2057, df=98",p=0.8375,,,,,,,,,
+25,,,AMp vs AMpu d7 MAP2-,,,,,"t=10.88, df=98",p<0.0001,,,AMp vs AMpu d7 MAP2-,,,,,"t=1.192, df=98",p=0.2361,,,,,,,,,
+26,,,AMp vs AMpu d14 MAP2-,,,,,"t=12.73, df=98",p<0.0001,,,AMp vs AMpu d14 MAP2-,,,,,"t=1.728, df=98",p=0.0872,,,,,,,,,

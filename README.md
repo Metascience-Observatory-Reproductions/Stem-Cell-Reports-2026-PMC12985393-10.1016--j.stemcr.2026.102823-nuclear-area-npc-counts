@@ -11,6 +11,10 @@
 
 Emily Fisher, Zhongjiao Jiang, Li Li, Gaurav Chhetri, Komal Saleem, Zhen Yan, Jian Feng. "ASCL1 promotes nuclear shrinkage in transdifferentiation by suppressing NUP37". *Stem Cell Reports* 2026, 21(3), article 102823. DOI: [10.1016/j.stemcr.2026.102823](https://doi.org/10.1016/j.stemcr.2026.102823). Europe PMC: [PMC12985393](https://europepmc.org/article/PMC/PMC12985393).
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Dataset
 
 The article has no data tables of this kind. The values are in the supplementary spreadsheet listed as "Table S1. Raw data and statistical analyses" (`mmc2.xlsx`). The Results say "All raw data and statistical analyses are in Table S1." The Highlights say "ASCL1 reduces nuclear size in the direct conversion of human fibroblasts to neurons" and "ASCL1 decreases the number and density of nuclear pore complexes in the conversion".
@@ -187,7 +191,3 @@ cd rngdetect_replay_kit && python replay.py
 ```
 
 **Funding stated** (Acknowledgments). "The work is supported by the 10.13039/100000002 National Institutes of Health grants NS113763 (J.F.), AG079797 (J.F. and Z.Y.), and NS127728 (J.F. and Z.Y.) and US Department of Veterans Affairs Merit Review award I01BX002452 (J.F.)."
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.

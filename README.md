@@ -92,7 +92,7 @@ Index 34 of the two Figure 3 columns (H40 and AP41) is the only cell of the six 
 ## Not explained
 
 - Index 34 of `14-` / `AP` (350 vs 340.11): possibly edited after generation, or drawn another way; not determined.
-- The other columns of the three raw sheets (for example the other 23 *Figure 1E* columns, the other *Figure 3B* columns, `MRC5 AMp` to `AG AMpu` in Supp. 7) did not match any generator in the `checks.py` window scan, the screen's original run (877 sequences, 8 hits, all in the six columns; `screen/original_run_meta.json`) or a partial CPU re-run (`screen/mmc2_screen_cpu.json`, stopped by its 600 s limit with the same hits). That is not a proof that no generator is involved.
+- The other columns of the three raw sheets (for example the other 23 *Figure 1E* columns, the other *Figure 3B* columns, `MRC5 AMp` to `AG AMpu` in Supp. 7) did not match any generator in the `checks.py` window scan, the screen's original run (877 sequences, 8 hits, all in the six columns; the screen's run record) or a partial CPU re-run (`screen/mmc2_screen_cpu.json`, stopped by its 600 s limit with the same hits). That is not a proof that no generator is involved.
 - Stream positions 0–49 of the NumPy seed-42 stream, and 50–649 and 700–949 between the Supp. 7 blocks, are not found in any column.
 - Why the blocks share seed 42 but use two libraries, and how the summary rows in Table S1 came to agree with them, is not known.
 - The `AG fibroblast`, `MRC5-derived neuron`, `GM-derived neuron` mismatches in Figure 1H (observation 3) are not explained.

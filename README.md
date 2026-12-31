@@ -190,4 +190,4 @@ python checks.py
 cd rngdetect_replay_kit && python replay.py
 ```
 
-**Funding stated** (Acknowledgments). "The work is supported by the 10.13039/100000002 National Institutes of Health grants NS113763 (J.F.), AG079797 (J.F. and Z.Y.), and NS127728 (J.F. and Z.Y.) and US Department of Veterans Affairs Merit Review award I01BX002452 (J.F.)."
+**Funding stated** (Acknowledgments). "The work is supported by the National Institutes of Health grants NS113763 (J.F.), AG079797 (J.F. and Z.Y.), and NS127728 (J.F. and Z.Y.) and US Department of Veterans Affairs Merit Review award I01BX002452 (J.F.)."
